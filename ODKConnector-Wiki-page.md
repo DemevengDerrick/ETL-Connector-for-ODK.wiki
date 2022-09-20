@@ -1,5 +1,3 @@
-# ODKConnector Wiki page
-
 Welcome to the odkconnector wiki!
 
 ODK Connector is a QGIS plugin to connect and fetch data from ODK cloud server. The data can then be saved in either csv, esri shapefile or GeoPackage formats.
